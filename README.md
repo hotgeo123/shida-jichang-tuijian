@@ -35,7 +35,7 @@
   - [1. 大米机场（BigME）](#1-大米机场bigme)
   - [2. 一枝红杏机场](#2-一枝红杏机场)
   - [3. CyberGuard 机场](#3-cyberguard-机场)
-  - [4. 精靈學院机场](#4-精靈學院机场riol-u443)
+  - [4. 精靈學院机场](#4-精靈學院机场riolu443)
   - [5. 赔钱机场](#5-赔钱机场)
   - [6. WgetCloud 机场](#6-wgetcloud-机场)
   - [7. 雪橇云机场](#7-雪橇云机场sledcloud)
@@ -63,11 +63,11 @@
 | 3 | CyberGuard 机场 | IEPL/IPLC 专线、多档套餐 | AI 工具、跨境访问、影音娱乐 | [查看详情](https://github.com/hotgeo123/cyberguard) |
 | 4 | 精靈學院机场 | RioLU.443、VLESS、跨平台支持 | 流媒体、多设备用户 | [查看详情](https://github.com/hotgeo123/riolu443) |
 | 5 | 赔钱机场 | 低价套餐、大流量、按量套餐 | 预算有限、流量需求较大 | [查看详情](https://github.com/jctz123/peiqianjichang) |
-| 6 | WgetCloud 机场 | 精品线路、多地区节点、分级套餐 | 对线路质量有要求的用户 | [查看资料](https://runtushare.net/3546/) |
-| 7 | 雪橇云机场 | Global Acceleration、多地区家宽线路 | AI、流媒体及日常使用 | [查看资料](https://runtushare.net/3546/) |
-| 8 | 乌龟云机场 | 包月套餐、不限时流量包 | 大流量和备用订阅需求 | [查看资料](https://runtushare.net/3546/)|
-| 9 | 红杏云机场 | 包月套餐、不限时流量包、EMBY | 家庭多设备、影音娱乐 | [查看资料](https://runtushare.net/3546/)|
-| 10 | 疾风云机场 | 中转线路、IPLC 专线、多档流量套餐 | 日常网络访问 | [查看资料](https://runtushare.net/3546/) |
+| 6 | WgetCloud 机场 | 精品线路、多地区节点、分级套餐 | 对线路质量有要求的用户 | [查看资料](#6-wgetcloud-机场) |
+| 7 | 雪橇云机场 | Global Acceleration、多地区家宽线路 | AI、流媒体及日常使用 | [查看资料](#7-雪橇云机场sledcloud) |
+| 8 | 乌龟云机场 | 包月套餐、不限时流量包 | 大流量和备用订阅需求 | [查看资料](#8-乌龟云机场)|
+| 9 | 红杏云机场 | 包月套餐、不限时流量包、EMBY | 家庭多设备、影音娱乐 | [查看资料](#9-红杏云机场)|
+| 10 | 疾风云机场 | 中转线路、IPLC 专线、多档流量套餐 | 日常网络访问 | [查看资料](#10-疾风云机场jfcloud) |
 
 ### 不同需求应该怎么选？
 
